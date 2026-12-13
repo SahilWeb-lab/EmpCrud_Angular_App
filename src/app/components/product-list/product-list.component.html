@@ -1,0 +1,7 @@
+<h1>Product List</h1>
+
+@for(product of productData(); track product.id) {
+  <div class="product-card">
+    <a [routerLink]="['/details', product.id]">{{ product.title }}</a>
+  </div>
+}

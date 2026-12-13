@@ -1,0 +1,14 @@
+<ul class="space-y-2">
+  @for(user of userData(); track user.id) {
+    <div class="flex justify-between items-center bg-amber-100 p-4 rounded shadow-md">
+      <div>
+        <h2 class="text-lg font-semibold">{{user.name}}</h2>
+        <p class="text-sm text-gray-600">Email: {{user.email}}</p>
+      </div>
+      <div class="flex gap-2">
+        <button class="bg-red-500 hover:bg-red-600 text-white text-xs font-medium py-1.5 px-5 rounded" (click)="deleteUser(user.id)">Delete</button>
+        <button class="bg-green-500 hover:bg-green-600 text-white text-xs font-medium py-1.5 px-5 rounded" (click)="editUser(user.id)">Edit</button>
+      </div>
+    </div>
+  }
+</ul>

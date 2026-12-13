@@ -1,0 +1,65 @@
+
+<div class="details-container">
+
+  <div class="page-header">
+    <div>
+      <h2>User Details</h2>
+      <p>View complete information about the selected user.</p>
+    </div>
+
+    <a routerLink="/users" class="back-btn">
+      ← Back to Users
+    </a>
+  </div>
+
+  <div class="profile-card">
+
+    <div class="profile-header">
+      <div class="profile-avatar">
+        {{ user().name.charAt(0)?.toUpperCase() }}
+      </div>
+
+      <h2>{{ user().name }}</h2>
+      <p>{{ user().email }}</p>
+
+      <span class="status">Registered User</span>
+    </div>
+
+    <div class="details-body">
+
+      <h3>Personal Information</h3>
+
+      <div class="details-grid">
+
+        <div class="detail-item">
+          <span>User ID</span>
+          <h4>#{{ user().id }}</h4>
+        </div>
+
+        <div class="detail-item">
+          <span>Full Name</span>
+          <h4>{{ user().name }}</h4>
+        </div>
+
+        <div class="detail-item">
+          <span>Email Address</span>
+          <h4>{{ user().email }}</h4>
+        </div>
+
+        <div class="detail-item">
+          <span>Age</span>
+          <h4>{{ user().age }} Years</h4>
+        </div>
+
+        <div class="detail-item">
+          <span>City</span>
+          <h4>{{ user().city }}</h4>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>

@@ -1,0 +1,14 @@
+<h2>Product Details</h2>
+
+<img src="{{ productData()?.thumbnail }}" alt="{{ productData()?.title }}" />
+
+<ul>
+  <li><strong>Title:</strong> {{ productData()?.title }}</li>
+  <li><strong>Description:</strong> {{ productData()?.description }}</li>
+  <li><strong>Price:</strong> ${{ productData()?.price }}</li>
+  <li><strong>Brand:</strong> {{ productData()?.brand }}</li>
+  <li><strong>Category:</strong> {{ productData()?.category }}</li>
+  <li><strong>Rating:</strong> {{ productData()?.rating }}</li>
+  <li><strong>Stock:</strong> {{ productData()?.stock }}</li>
+  <li><strong>Discount Percentage:</strong> {{ productData()?.discountPercentage }}%</li>
+</ul>
